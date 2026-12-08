@@ -16,6 +16,7 @@ LINE = (
 
 def main():
     # Gate: exactly one sentence, under 200 characters, no newlines.
+    # (Revised: behavior unchanged.)
     assert "\n" not in LINE and len(LINE) < 200, len(LINE)
     assert LINE.endswith(".") and LINE.count(".") == 1
     os.makedirs("/output", exist_ok=True)
